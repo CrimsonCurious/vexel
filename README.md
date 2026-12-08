@@ -1,4 +1,6 @@
-** Note **
+Note
+---
+
 This project has been abandoned and it's not going to get maintenance frequently 
 
 # Vexel
