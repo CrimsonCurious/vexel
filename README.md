@@ -1,3 +1,6 @@
+** Note **
+This project has been abandoned and it's not going to get maintenance frequently 
+
 # Vexel
 
 Vexel is a lightweight, self-contained Android APK builder written in Kotlin. It is designed to build Android applications directly on Android devices without requiring Android Studio, Gradle, or a desktop computer.
